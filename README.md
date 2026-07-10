@@ -29,8 +29,6 @@ The project also includes Dark Mode, a Browser Rendering Pipeline visualization,
 
 ---
 
-## 🚀 Live Demo
-
 ## 🔗 Live Website: 
 https://raganikumari9798.github.io/Task-Manager/
 
