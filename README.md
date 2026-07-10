@@ -31,17 +31,18 @@ The project also includes Dark Mode, a Browser Rendering Pipeline visualization,
 
 ## 🚀 Live Demo
 
-## 🔗 Live Website: https://raganikumari9798.github.io/Task-Manager/
+## 🔗 Live Website: 
+https://raganikumari9798.github.io/Task-Manager/
 
 ## 📸 Screenshots
 
-### 🌙 Dark Mode
+### ☀️ Light Mode
 
 <img width="1910" height="976" alt="Image" src="https://github.com/user-attachments/assets/97b6ea16-76c6-4310-b925-dc74aee882a2" />
 
 ---
 
-### ☀️ Light Mode
+### 🌙 Dark Mode
 
 <img width="1917" height="966" alt="Image" src="https://github.com/user-attachments/assets/3d5d16e1-e804-4c06-929d-44cf75a6b95c" />
 
@@ -127,10 +128,9 @@ Contributions are welcome!
 
 **Ragani Kumari**
 
--GitHub:
-https://github.com/RaganiKumari9798
+- GitHub: https://github.com/RaganiKumari9798
 
--Live Project: https://raganikumari9798.github.io/Task-Manager/ 
+- Live Project: https://raganikumari9798.github.io/Task-Manager/ 
 
 ---
 
