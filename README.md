@@ -28,7 +28,8 @@ The project also includes Dark Mode, a Browser Rendering Pipeline visualization,
 - Local Storage
 
 ---
-## 📸 Preview
+
+## 🌐 Live Demo
 
 #### 🔗 Live Website: https://raganikumari9798.github.io/Task-Manager/
 
@@ -56,10 +57,6 @@ git clone https://github.com/RaganiKumari9798/Task-Manager.git
 2. Open the project folder.
 
 3. Open `index.html` in your browser or run it using **Live Server** in VS Code.
-
-## 🌐 Live Demo
-
-https://raganikumari9798.github.io/Task-Manager/
 
 ---
 
