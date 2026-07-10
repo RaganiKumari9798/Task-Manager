@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="left-panel">
+        <div class="logo">
+          <img src="logopic.jpeg" alt="image not found" />
+        </div>
+        <div class="left-content">
+          <li class="active">
+            <i class="ri-calendar-line"></i>
+            All Tasks
+            <span class="count" id="allCount">0</span>
+          </li>
+
+          <li>
+            <i class="ri-checkbox-blank-circle-line"></i>
+            To Do
+            <span class="count" id="todoCount">0</span>
+          </li>
+
+          <li>
+            <i class="ri-time-line"></i>
+            In Progress
+            <span class="count" id="progressCount">0</span>
+          </li>
+
+          <li>
+            <i class="ri-checkbox-circle-line"></i>
+            Complete
+            <span class="count" id="completeCount">0</span>
+          </li>
+          <hr />
+
+          <li>
+            <i class="ri-settings-3-line"></i>
+            Settings
+          </li>
+
+          <li>
+            <i class="ri-information-line"></i>
+            About Us
+          </li>
+
+          <div class="left-image">
+            <img src="bottom-pic.png" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <div class="heading">
+          <div class="left">
+            <i class="ri-calendar-todo-fill"></i>
+            <h1>My Tasks</h1>
+          </div>
+          <div class="right">
+            <div class="btn">
+              <button class="addbtn">
+                <i class="ri-add-large-line"></i>Add Task
+              </button>
+              <button class="clearbtn">Clear Tasks</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="scr">
+          <div class="input">
+            <i class="ri-search-line"></i>
+            <input class="search" data-search placeholder="Search tasks..." />
+          </div>
+          <div class="rendering">
+            <button id="pipelineBtn" class="pipeline-btn">
+              Show Browser Rendering
+            </button>
+            <button id="themebtn" data-theme="light">🌙 Dark Mode</button>
+          </div>
+        </div>
+
+        <!-- Task Header -->
+        <div class="task-header">
+          <h2>My Tasks</h2>
+          <div class="total-task">
+            Total Tasks:
+            <span id="totalTask">0</span>
+          </div>
+        </div>
+
+        <!-- Task Container -->
+        <div class="task-container">
+          <!-- <div class="task-card">
+
+        <div class="task-left">
+            <input type="checkbox">
+
+            <div class="task-info">
+                <h3>Learn JavaScript DOM</h3>
+                <p>Due Date:- 25 July, 2026</p>
+            </div>
+        </div>
+
+        <div class="task-right">
+
+            <span class="status pending">Pending</span>
+
+            <i class="ri-edit-line edit"></i>
+
+            <i class="ri-delete-bin-line delete"></i>
+
+        </div>
+
+    </div> -->
+        </div>
+      </div>
+
+      <!-- </div> -->
+
+      <!-- Add Task Modal -->
+      <div class="modal" id="taskModal">
+        <div class="modal-box">
+          <div class="modal-header">
+            <h2>Add New Task</h2>
+            <!-- <i class="ri-close-line" id="closeModal"></i> -->
+          </div>
+
+          <form id="taskForm">
+            <div class="field">
+              <label>Task Title</label>
+              <input type="text" placeholder="Enter task title" />
+            </div>
+
+            <div class="field">
+              <label>Description</label>
+              <textarea placeholder="Enter description"></textarea>
+            </div>
+
+            <div class="field">
+              <label>Status</label>
+
+              <select id="status">
+                <option value="todo">🔵 To-Do</option>
+
+                <option value="progress">🟠 In Progress</option>
+
+                <option value="completed">🟢 Completed</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Due Date</label>
+              <input type="date" />
+            </div>
+            <div class="btn-div">
+              <button class="cancelbtn">Cancel</button>
+
+              <button type="submit" class="saveBtn">Save Task</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Browser Rendering Modal -->
+
+      <div class="pipeline-modal" id="pipelineModal">
+        <div class="pipeline-box">
+          <div class="pipeline-header">
+            <h2>Browser Rendering Pipeline</h2>
+
+            <i class="ri-close-line" id="closePipeline"></i>
+          </div>
+
+          <div class="pipeline-content">
+            <div class="box">HTML</div>
+            <div class="arrow">↓</div>
+
+            <div class="box">Parsing</div>
+            <div class="arrow">↓</div>
+
+            <div class="box">Tokenization</div>
+            <div class="arrow">↓</div>
+
+            <div class="box">DOM Tree</div>
+
+            <div class="merge">
+              <div class="box">CSS</div>
+              <div class="arrow">↓</div>
+              <div class="box">CSSOM Tree</div>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="box green">Render Tree</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="box">Layout</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="box">Paint</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="box">Composite</div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
