@@ -28,9 +28,9 @@ The project also includes Dark Mode, a Browser Rendering Pipeline visualization,
 - Local Storage
 
 ---
+## 📸 Preview
 
-## 🔗 Live Website: 
-https://raganikumari9798.github.io/Task-Manager/
+#### 🔗 Live Website: https://raganikumari9798.github.io/Task-Manager/
 
 ## 📸 Screenshots
 
